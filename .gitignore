@@ -1,0 +1,8 @@
+.venv
+data/*
+assets
+.github
+index.html
+.nojekyll
+.idea
+.env
