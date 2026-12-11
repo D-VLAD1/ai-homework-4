@@ -1,13 +1,15 @@
 kaggle==2.2.5
 pandas==3.1.2
 ipykernel==7.4.0
-dotenv==0.9.9
+python-dotenv==1.2.4
 torch==2.15.0
 torchvision==0.29.2
 transformers>=4.57.1,<5
-huggingface-hub
+huggingface-hub==0.36.2
 accelerate==1.16.0
 sentencepiece==0.2.3
 tqdm==4.70.1
 peft>=0.17,<0.19
 bitsandbytes>=0.46
+safetensors==0.8.0
+sentencepiece==0.2.3
