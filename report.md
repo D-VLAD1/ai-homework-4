@@ -47,7 +47,8 @@ Program-of-thoughts is an approach of using LLM/SLM where the model generates th
 numbers and the operation to be done. Then, the Python executes is using CPU and returns the value to the model.
 
 Also, I did fine-tuning with 4-bit QLoRa (with 3 epoch) and trained model to generate proper mathematical expressions
-for further python processing.
+for further python processing. further processing in Python. To create the target expressions, I parsed the training 
+dataset, replaced numbers with letter variables, and used hand-written rules to determine the operations for each problem.
 
 And finally, I used dynamic few-shot prompting strategy for providing examples of how to compose the expression in similar tasks.
 
